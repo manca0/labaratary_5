@@ -10,7 +10,7 @@ int main() {
     char temp_name[NAME_LEN];
     char temp_theme[THEME_LEN];
     char search_term[NAME_LEN];
-    int temp_sales, min_sales, max_sales;
+    int temp_sales;
     int temp_index;
     int press_button = 0;
 
